@@ -14,3 +14,9 @@ VALUES
 ('Freddy', '2000-03-09', 5, 9),
 ('Lucky', '2000-06-24', 2, 10),
 ('Sly', '2002-06-08', 1, 10);
+
+INSERT INTO visits (pet_id, visit_date, description) VALUES
+(7, '2010-03-04', 'rabies shot'),
+(8, '2011-03-04', 'rabies shot'),
+(8, '2009-06-04', 'neutered'),
+(7, '2008-09-04', 'spayed');
